@@ -1,5 +1,8 @@
 ## Hi everyone, I’m Imam Saputra 👩‍💻
 
+# 💫 About Me:
+I work as an Application Technical Support (DevOps) with approximately two years of experience in web application development and maintenance. I am familiar with using Laravel, JavaScript, MySQL, and Bootstrap for updating and maintaining applications in the company. In addition, I also use Figma for design needs and GitHub for version control to make the development process easier and more efficient.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/imamsaputra12) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saputraimam151@gmail.com) 
@@ -10,6 +13,9 @@
 ![](https://github-readme-stats.vercel.app/api?username=BroBonjol&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=BroBonjol&theme=shadow_blue&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=BroBonjol&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=BroBonjol&limit=5&theme=dark&combine_all_yearly_contributions=true)
